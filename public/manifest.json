@@ -1,0 +1,19 @@
+{
+  "name": "Saathi - Driver Voice Co-pilot",
+  "short_name": "Saathi",
+  "description": "Hands-free voice-first co-pilot for Indian commercial drivers",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0f1a",
+  "theme_color": "#e94560",
+  "categories": ["navigation", "productivity"],
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%230f0f1a'/><circle cx='96' cy='80' r='35' fill='none' stroke='%2300d4aa' stroke-width='6'/><rect x='88' y='50' width='16' height='60' rx='8' fill='%2300d4aa'/><path d='M60 130 Q96 160 132 130' fill='none' stroke='%23e94560' stroke-width='5' stroke-linecap='round'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
